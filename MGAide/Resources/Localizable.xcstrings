@@ -147,29 +147,6 @@
         }
       }
     },
-    "%@听歌日历" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ Listening Calendar"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@のリスニングカレンダー"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@聽歌日曆"
-          }
-        }
-      }
-    },
     "%@年听歌足迹" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -542,29 +519,6 @@
     },
     "+%@" : {
       "shouldTranslate" : false
-    },
-    "24 小时可用率 %@" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "24-hour uptime %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "過去24時間の稼働率 %@"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "24 小時可用率 %@"
-          }
-        }
-      }
     },
     "B 站 UID" : {
       "localizations" : {
@@ -1089,29 +1043,6 @@
         }
       }
     },
-    "不公开" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Private"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "非公開"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "唔公開"
-          }
-        }
-      }
-    },
     "不同歌曲" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1267,29 +1198,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "專輯試聽"
-          }
-        }
-      }
-    },
-    "专辑速听加载失败" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Couldn’t load album previews"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アルバムの試聴を読み込めませんでした"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "載入專輯試聽失敗"
           }
         }
       }
@@ -1726,29 +1634,6 @@
         }
       }
     },
-    "今日时长" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Today"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今日の再生時間"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今日聽歌時間"
-          }
-        }
-      }
-    },
     "今日暂无听歌记录" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1790,29 +1675,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "由一句「你好」開始"
-          }
-        }
-      }
-    },
-    "从交换过的名片中选择" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose from exchanged cards"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "交換した名刺から選ぶ"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從交換過嘅名片揀選"
           }
         }
       }
@@ -1904,29 +1766,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已搵到嘅用戶"
-          }
-        }
-      }
-    },
-    "位置" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Location"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "位置情報"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "位置"
           }
         }
       }
@@ -2928,29 +2767,6 @@
         }
       }
     },
-    "删除搜索记录" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete search entry"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "履歴を削除"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "刪除搜尋記錄"
-          }
-        }
-      }
-    },
     "删除播放缓存？" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -3038,29 +2854,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新整理"
-          }
-        }
-      }
-    },
-    "刷新资料" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Refresh Profile"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロフィールを更新"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理資料"
           }
         }
       }
@@ -3220,52 +3013,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "載入更多"
-          }
-        }
-      }
-    },
-    "加载群聊中…" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Loading group chats…"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "グループチャットを読み込み中…"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "載入緊群聊…"
-          }
-        }
-      }
-    },
-    "动作" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Animation"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "動作"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "動作"
           }
         }
       }
@@ -3950,29 +3697,6 @@
         }
       }
     },
-    "可在设置 → 音频中调整屏蔽规则。" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Change blocked-content rules in Settings → Audio."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "「設定」→「オーディオ」でブロックの条件を変更できます。"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以喺「設定」→「音訊」調整封鎖規則。"
-          }
-        }
-      }
-    },
     "可在设置 → 音频中调整屏蔽规则，收藏仍然保留。" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -4522,52 +4246,6 @@
         }
       }
     },
-    "在线" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Online"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "稼働中"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在線"
-          }
-        }
-      }
-    },
-    "在线 %lld / %lld" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld of %2$lld online"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%2$lld 件中 %1$lld 件がオンライン"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld / %2$lld 個在線"
-          }
-        }
-      }
-    },
     "在雷达页面保存用户后，记录会显示在这里" : {
       "localizations" : {
         "en" : {
@@ -4586,29 +4264,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "喺雷達儲存嘅用戶會喺呢度顯示。"
-          }
-        }
-      }
-    },
-    "地图下载" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Download Map"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "マップをダウンロード"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "下載地圖"
           }
         }
       }
@@ -4654,29 +4309,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "填寫個人留言"
-          }
-        }
-      }
-    },
-    "填写你的居住城市，例如 厦门" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enter your city, for example Xiamen"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "お住まいの都市を入力（例：厦門）"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入你住嘅城市，例如廈門"
           }
         }
       }
@@ -4750,29 +4382,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "填写音乐、图库等内容目录的 HTTPS 地址。"
-          }
-        }
-      }
-    },
-    "处理中" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In Progress"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "対応中"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "處理中"
           }
         }
       }
@@ -5097,29 +4706,6 @@
         }
       }
     },
-    "将清除图片、网络、歌词和临时缓存，不会删除已下载歌曲、素材、收藏或登录数据。" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This clears image, network, lyric, and temporary caches. Downloads, favorites, and sign-in data are kept."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "画像、通信、歌詞、一時ファイルのキャッシュを消去します。ダウンロード、お気に入り、ログイン情報は保持されます。"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "會清除圖片、網絡、歌詞同暫存快取。已下載項目、收藏同登入資料會保留。"
-          }
-        }
-      }
-    },
     "将清除图片、网络和歌词的临时文件。播放缓存和已下载的歌曲可在「离线音乐」中管理。" : {
       "localizations" : {
         "en" : {
@@ -5187,29 +4773,6 @@
         }
       }
     },
-    "尚未绑定游戏角色" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No linked character"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャラクター未連携"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚未綁定遊戲角色"
-          }
-        }
-      }
-    },
     "尚未配置内容源" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5258,29 +4821,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "區域網絡訊息"
-          }
-        }
-      }
-    },
-    "居住" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Residence"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "居住地"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "居住地"
           }
         }
       }
@@ -5511,75 +5051,6 @@
         }
       }
     },
-    "已交换的名片" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exchanged Cards"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "交換した名刺"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已交換嘅名片"
-          }
-        }
-      }
-    },
-    "已催更 %@ 次" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ prompts sent"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "催促 %@ 回"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已催更 %@ 次"
-          }
-        }
-      }
-    },
-    "已催更 %lld 次" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld prompts sent"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "催促 %lld 回"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已催更 %lld 次"
-          }
-        }
-      }
-    },
     "已关闭" : {
       "localizations" : {
         "en" : {
@@ -5625,52 +5096,6 @@
         }
       }
     },
-    "已复制" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copied"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コピーしました"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已複製"
-          }
-        }
-      }
-    },
-    "已复制百度网盘链接" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Baidu Netdisk link copied"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "百度網盤のリンクをコピーしました"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已複製百度網盤連結"
-          }
-        }
-      }
-    },
     "已复制群号" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5690,29 +5115,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已複製群號"
-          }
-        }
-      }
-    },
-    "已完成" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completed"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完了"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已完成"
           }
         }
       }
@@ -6210,29 +5612,6 @@
         }
       }
     },
-    "当前不可用" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Currently unavailable"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在利用できません"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫時用唔到"
-          }
-        }
-      }
-    },
     "当前日志仅保留在内存中，退出应用后可能丢失。" : {
       "localizations" : {
         "en" : {
@@ -6302,29 +5681,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "目前版本 v%@"
-          }
-        }
-      }
-    },
-    "微信" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WeChat"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WeChat"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "微信"
           }
         }
       }
@@ -6417,29 +5773,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "總時間"
-          }
-        }
-      }
-    },
-    "总计" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "合計"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總計"
           }
         }
       }
@@ -6626,29 +5959,6 @@
         }
       }
     },
-    "我的收藏" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "My Favorites"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "お気に入り"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "我嘅收藏"
-          }
-        }
-      }
-    },
     "我的页面支持自选小组件。工具新增手持弹幕和充电音效，并修复图库顶部遮挡。" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -6760,29 +6070,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "手持彈幕"
-          }
-        }
-      }
-    },
-    "手机号" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mobile Number"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "携帯番号"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "手機號碼"
           }
         }
       }
@@ -7358,29 +6645,6 @@
         }
       }
     },
-    "搜索歌曲、专辑、素材或工具" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Search songs, albums, clips or tools"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "曲・アルバム・素材・ツールを検索"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋歌曲、專輯、素材或者工具"
-          }
-        }
-      }
-    },
     "搜索范围" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7700,29 +6964,6 @@
         }
       }
     },
-    "收款方 UID：%@" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recipient UID: %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "受取人 UID：%@"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "收款人 UID：%@"
-          }
-        }
-      }
-    },
     "收藏" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7880,29 +7121,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "收起附件"
-          }
-        }
-      }
-    },
-    "故障" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Offline"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "障害"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "故障"
           }
         }
       }
@@ -8674,29 +7892,6 @@
         }
       }
     },
-    "暂无可清理的缓存。" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "There’s no cache to clear."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "消去できるキャッシュがありません。"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "冇快取可以清除。"
-          }
-        }
-      }
-    },
     "暂无可用音效" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9083,29 +8278,6 @@
         }
       }
     },
-    "曲库中还没有歌曲。" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "There are no tracks in the library yet."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ライブラリにはまだ曲がありません。"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "曲庫入面仲未有歌。"
-          }
-        }
-      }
-    },
     "曲库加载失败" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9216,52 +8388,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更新"
-          }
-        }
-      }
-    },
-    "更新于 %@" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Updated %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新 %@"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新於 %@"
-          }
-        }
-      }
-    },
-    "最多20个字，让对方记住你" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leave a message of up to 20 characters"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "20 文字以内でメッセージを残せます"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最多 20 個字，留句說話畀對方"
           }
         }
       }
@@ -9447,29 +8573,6 @@
         }
       }
     },
-    "服务器" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Servers"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サーバー"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "伺服器"
-          }
-        }
-      }
-    },
     "服务器返回的账号资料不完整，请稍后重试" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -9489,29 +8592,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "伺服器傳返嘅帳戶資料唔完整，請遲啲再試。"
-          }
-        }
-      }
-    },
-    "未完成" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Not completed"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未完了"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未完成"
           }
         }
       }
@@ -9674,29 +8754,6 @@
         }
       }
     },
-    "未配置" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Not set up"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未設定"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未設定"
-          }
-        }
-      }
-    },
     "本周单曲" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -9830,29 +8887,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "今個月熱門歌曲"
-          }
-        }
-      }
-    },
-    "本月时长" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This Month"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今月の再生時間"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今個月聽歌時間"
           }
         }
       }
@@ -10012,52 +9046,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "睇名片詳情"
-          }
-        }
-      }
-    },
-    "查看和播放你已收藏的歌曲" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "View and play the tracks you’ve favorited."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "お気に入りの曲を表示して再生します。"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "睇同播放你收藏咗嘅歌曲。"
-          }
-        }
-      }
-    },
-    "查看官网" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Official Website"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "公式サイト"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "查看官網"
           }
         }
       }
@@ -10309,52 +9297,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢查更新"
-          }
-        }
-      }
-    },
-    "检测中" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Checking"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "確認中"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢查中"
-          }
-        }
-      }
-    },
-    "模型" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Model"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "モデル"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "模型"
           }
         }
       }
@@ -11662,29 +10604,6 @@
         }
       }
     },
-    "清除搜索框" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clear search field"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "検索欄をクリア"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "清空搜尋欄"
-          }
-        }
-      }
-    },
     "清除搜索记录" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12146,29 +11065,6 @@
         }
       }
     },
-    "登录后查看" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sign in to view"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ログインして表示"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "登入後查看"
-          }
-        }
-      }
-    },
     "登录账号" : {
       "localizations" : {
         "en" : {
@@ -12466,29 +11362,6 @@
       }
     },
     "示例歌词预览" : {},
-    "离线" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Offline"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "オフライン"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "離線"
-          }
-        }
-      }
-    },
     "离线音乐" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12670,29 +11543,6 @@
         }
       }
     },
-    "累计听歌" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total Listening Time"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累計リスニング時間"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累計聽歌時間"
-          }
-        }
-      }
-    },
     "纪念日" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12781,29 +11631,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "結束錄音並傳送"
-          }
-        }
-      }
-    },
-    "维护中" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Under Maintenance"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "メンテナンス中"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "維護中"
           }
         }
       }
@@ -12919,29 +11746,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "編輯留言"
-          }
-        }
-      }
-    },
-    "编辑联系方式" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Edit Contact Details"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "連絡先を編集"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯聯絡方法"
           }
         }
       }
@@ -13079,29 +11883,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "聊天記錄會留喺呢部裝置。"
-          }
-        }
-      }
-    },
-    "联系方式" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contact"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "連絡先"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聯絡方法"
           }
         }
       }
@@ -13489,52 +12270,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暫時載入唔到貼圖"
-          }
-        }
-      }
-    },
-    "角色" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Character"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャラクター"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "角色"
-          }
-        }
-      }
-    },
-    "记录" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "History"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "履歴"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "記錄"
           }
         }
       }
@@ -14051,29 +12786,6 @@
         }
       }
     },
-    "请输入联系方式" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enter contact details"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "連絡先を入力してください"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請輸入聯絡方法"
-          }
-        }
-      }
-    },
     "账号" : {
       "localizations" : {
         "en" : {
@@ -14092,29 +12804,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "帳戶"
-          }
-        }
-      }
-    },
-    "账号或密码错误" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Incorrect account or password"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アカウントまたはパスワードが違います"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "帳戶或者密碼錯誤"
           }
         }
       }
@@ -14302,29 +12991,6 @@
         }
       }
     },
-    "身份验证" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Authentication"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "認証"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "身分驗證"
-          }
-        }
-      }
-    },
     "软件使用条款" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14415,29 +13081,6 @@
         }
       }
     },
-    "输入内容" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enter text"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "テキストを入力"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入內容"
-          }
-        }
-      }
-    },
     "输入应援文字" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14501,29 +13144,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最近上新"
-          }
-        }
-      }
-    },
-    "近期事件" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recent Incidents"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最近の障害情報"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "近期事件"
           }
         }
       }
@@ -15099,29 +13719,6 @@
         }
       }
     },
-    "部分内容加载失败：%@" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Some content couldn’t load: %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一部のコンテンツを読み込めませんでした：%@"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "部分內容載入失敗：%@"
-          }
-        }
-      }
-    },
     "重新加载" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -15163,29 +13760,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再試"
-          }
-        }
-      }
-    },
-    "重新登录" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sign In Again"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再度ログイン"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新登入"
           }
         }
       }
@@ -15710,75 +14284,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "顏色與效果"
-          }
-        }
-      }
-    },
-    "首个 iOS 正式版本" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "First iOS Release"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iOS 初回正式リリース"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "首個 iOS 正式版本"
-          }
-        }
-      }
-    },
-    "首页" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Home"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ホーム"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主頁"
-          }
-        }
-      }
-    },
-    "验证身份" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unlock"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "本人確認"
-          }
-        },
-        "yue-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "驗證身分"
           }
         }
       }
